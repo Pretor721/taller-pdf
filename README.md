@@ -12,7 +12,7 @@ Editor de PDF en **un solo archivo HTML**. Se abre con doble clic en Chrome o Ed
 
 ## Qué hace
 
-- Une varios PDF y ordena, gira, borra o extrae hojas.
+- Une varios PDF, inserta hojas en blanco y ordena, gira, borra o extrae hojas.
 - Edita los textos del PDF y añade textos, imágenes, sellos, resaltados y notas.
 - Tapa datos y pone marcas de agua, también sobre fotos y escaneos (pantalla MarcaDoc).
 - Reconoce el texto de documentos escaneados (OCR en español).
